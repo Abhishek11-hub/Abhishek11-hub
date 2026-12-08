@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Abhishek Yadav
 
-### Full Stack Developer | B.E. Information Technology Student
+### Aspiring Full Stack Developer | B.E. Information Technology Student | AI/ML Enthusiast | Cybersecurity Enthusiast
 
 **Building ideas into real-world applications.**
 
