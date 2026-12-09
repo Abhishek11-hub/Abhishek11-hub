@@ -193,7 +193,7 @@ A concept-stage platform designed to connect skilled local workers such as carpe
 
 <div align="center">
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Abhishek11-hub&show_icons=true&theme=transparent&hide_border=true&count_private=true&title_color=45D483&icon_color=45D483&text_color=FFFFFF)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Abhishek11-hub&show_icons=true&theme=transparent&hide_border=true&count_private=true&title_color=16A765&icon_color=16A765&text_color=24292F&bg_color=FFFFFF)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Abhishek11-hub&theme=dark&hide_border=true&ring=45D483&fire=45D483&currStreakLabel=45D483)
 
